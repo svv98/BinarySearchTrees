@@ -1,0 +1,20 @@
+{
+  "name": "binarysearchtrees",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/svv98/BinarySearchTrees.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/svv98/BinarySearchTrees/issues"
+  },
+  "homepage": "https://github.com/svv98/BinarySearchTrees#readme"
+}
